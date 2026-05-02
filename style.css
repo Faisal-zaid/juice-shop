@@ -46,3 +46,20 @@ header{
     justify-content: space-around;
 
 }
+.hero-section h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-size: 64px;
+    width: 400px;
+    text-transform: capitalize;
+}
+span{
+    color: rgb(194, 75, 16);
+}
+.hero-section p{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-size: 18px;
+    width: 300px;
+    padding: 30px 0px;
+}
