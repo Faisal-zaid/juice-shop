@@ -63,3 +63,14 @@ span{
     width: 300px;
     padding: 30px 0px;
 }
+.hero-section button{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: white;
+    width: 135px;
+    height: 65px;
+    border-radius: 50px 0px 50px 0px;
+    background-color: orangered;
+    border: none;
+}
